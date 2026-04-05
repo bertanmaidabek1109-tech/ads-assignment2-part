@@ -13,7 +13,7 @@ Adds a new node at the start of the list.
 A new node is created and its `next` pointer is set to the current head. Then the head is updated to this new node.
 
 📷 Screenshot:
-<!-- Add screenshot here -->
+![1task.png](screenshots/1task.png)
 
 ---
 
@@ -24,7 +24,7 @@ Adds a new node at the end of the list.
 The list is traversed until the last node is reached. The `next` pointer of the last node is then set to the new node.
 
 📷 Screenshot:
-<!-- Add screenshot here -->
+![2task.png](screenshots/2task.png)
 
 ---
 
@@ -35,7 +35,7 @@ Removes the last node from the list.
 The list is traversed to find the second-to-last node. Its `next` pointer is set to `null`, removing the last node.
 
 📷 Screenshot:
-<!-- Add screenshot here -->
+![3task.png](screenshots/3task.png)
 
 ---
 
@@ -46,7 +46,7 @@ Displays all elements of the list.
 Starting from the head, each node’s value is printed until the end of the list (`null`) is reached.
 
 📷 Screenshot:
-<!-- Add screenshot here -->
+![4task.png](screenshots/4task.png)
 
 ---
 
@@ -57,7 +57,7 @@ Checks whether a specific value exists in the list.
 The list is traversed node by node. If a node with the target value is found, the function returns `true`; otherwise, it returns `false`.
 
 📷 Screenshot:
-<!-- Add screenshot here -->
+![5task.png](screenshots/5task.png)
 
 ---
 
@@ -68,7 +68,7 @@ Inserts a node at a specified index (0-based).
 The list is traversed to the desired position. The new node is inserted by adjusting the `next` pointers of surrounding nodes.
 
 📷 Screenshot:
-<!-- Add screenshot here -->
+![6task.png](screenshots/6task.png)
 
 ---
 
@@ -79,7 +79,7 @@ Removes the first occurrence of a given value.
 The list is traversed to find the node containing the value. The previous node’s `next` pointer is updated to skip the target node.
 
 📷 Screenshot:
-<!-- Add screenshot here -->
+![7task.png](screenshots/7task.png)
 
 ---
 
@@ -90,7 +90,7 @@ Merges another linked list with the current list.
 The last node of the first list is connected to the head of the second list, combining both lists into one.
 
 📷 Screenshot:
-<!-- Add screenshot here -->
+![8task.png](screenshots/8task.png)
 
 ---
 
@@ -101,7 +101,7 @@ Reverses the order of nodes in the list.
 The direction of each node’s `next` pointer is changed so that the list is reversed. The head is updated to the last node.
 
 📷 Screenshot:
-<!-- Add screenshot here -->
+![9task.png](screenshots/9task.png)
 
 ---
 
@@ -112,7 +112,7 @@ Sorts the elements of the list (Insertion Sort).
 A new sorted list is built by inserting each element from the original list into its correct position.
 
 📷 Screenshot:
-<!-- Add screenshot here -->
+![10task.png](screenshots/10task.png)
 
 ---
 
