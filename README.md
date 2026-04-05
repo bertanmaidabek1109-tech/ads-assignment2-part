@@ -115,9 +115,3 @@ A new sorted list is built by inserting each element from the original list into
 ![10task.png](screenshots/10task.png)
 
 ---
-
-## 🚀 Conclusion
-
-This project demonstrates the core operations of a singly linked list and helps understand how dynamic data structures work in Java.
-
----
